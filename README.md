@@ -25,7 +25,7 @@ Just files on your machine.
 | 02 | **Cairn** | ✅ Live | [Cairn](https://FulledStacked.github.io/cairn/) |
 | 03 | **Loom** | ✅ Live | [Loom](https://FulledStacked.github.io/loom/) |
 | 04 | **Moss** | ✅ Live | [Moss](https://FulledStacked.github.io/moss/) |
-| 05 | **Kiln** | 🔜 Soon | — |
+| 05 | **Kiln** | ✅ Live | [Kiln](https://FulledStacked.github.io/kiln/) |
 | 06 | **Hush** | 🔜 Soon | — |
 | 07 | **Understory CSS** | 🔜 Soon | — |
 
