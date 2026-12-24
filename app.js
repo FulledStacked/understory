@@ -21,7 +21,7 @@ const PROJECTS = [
     name: "Moss",
     description: "A colour palette builder with WCAG contrast checks. Export to CSS, Tailwind, or Figma tokens.",
     tags: ["design", "tool", "accessibility"],
-    url: "url: "https://FulledStacked.github.io/moss/""
+    url: "https://FulledStacked.github.io/moss/""
   },
   {
     name: "Kiln",
