@@ -24,7 +24,7 @@ Just files on your machine.
 | 01 | **Fieldnotes** | ✅ Live | [Fieldnotes](https://FulledStacked.github.io/fieldnotes/) |
 | 02 | **Cairn** | ✅ Live | [Cairn](https://FulledStacked.github.io/cairn/) |
 | 03 | **Loom** | ✅ Live | [Loom](https://FulledStacked.github.io/loom/) |
-| 04 | **Moss** | 🔜 Soon | — |
+| 04 | **Moss** | ✅ Live | [Moss](https://FulledStacked.github.io/moss/) |
 | 05 | **Kiln** | 🔜 Soon | — |
 | 06 | **Hush** | 🔜 Soon | — |
 | 07 | **Understory CSS** | 🔜 Soon | — |
