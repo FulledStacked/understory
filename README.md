@@ -19,17 +19,15 @@ Just files on your machine.
 
 ## Projects
 
-| # | Project | What it is | Stack |
-|---|---------|------------|-------|
-| 01 | **Fieldnotes** | Local-first journal. Writes markdown to your disk. | Web, IndexedDB |
-| 02 | **Cairn** | Bookmark manager that lives in your browser. Export to HTML/JSON. | Web, IndexedDB |
-| 03 | **Loom** | Tiny static site generator. Markdown in, HTML out. | CLI, Node |
-| 04 | **Moss** | Colour palette builder with WCAG contrast checks. | Web |
-| 05 | **Kiln** | Small local database for web apps. JSON-shaped API. | JS library |
-| 06 | **Hush** | Minimal focus timer. One file, offline, no tracking. | Web |
-| 07 | **Understory CSS** | Small opinionated CSS starter. ~3KB, no build step. | CSS |
-
-Full descriptions and download links are on the live site.
+| # | Project | Status | Link |
+|---|---------|--------|------|
+| 01 | **Fieldnotes** | ✅ Live | [Fieldnotes](https://FulledStacked.github.io/fieldnotes/) |
+| 02 | **Cairn** | ✅ Live | [Cairn](https://FulledStacked.github.io/cairn/) |
+| 03 | **Loom** | 🔜 Soon | — |
+| 04 | **Moss** | 🔜 Soon | — |
+| 05 | **Kiln** | 🔜 Soon | — |
+| 06 | **Hush** | 🔜 Soon | — |
+| 07 | **Understory CSS** | 🔜 Soon | — |
 
 ---
 
