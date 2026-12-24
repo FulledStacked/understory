@@ -13,9 +13,9 @@ const PROJECTS = [
   },
   {
     name: "Loom",
-    description: "A tiny static site generator. Markdown in, HTML out. Single binary, zero config, works offline.",
+    description: "A tiny static site generator. Markdown in, HTML out. Single file, zero config, works offline.",
     tags: ["cli", "static-site", "tool"],
-    url: "https://github.com/FulledStacked/loom"
+    url: "https://FulledStacked.github.io/loom/"
   },
   {
     name: "Moss",
