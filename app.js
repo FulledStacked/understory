@@ -39,7 +39,7 @@ const PROJECTS = [
     name: "Understory CSS",
     description: "A small, opinionated CSS starter. ~3KB, no build step, aesthetic first.",
     tags: ["css", "starter", "library"],
-    url: "https://github.com/FulledStacked/understory-css"
+    url: "https://FulledStacked.github.io/understory-css/"
   }
 ];
 
