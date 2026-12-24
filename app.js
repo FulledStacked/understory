@@ -19,7 +19,7 @@ const PROJECTS = [
   },
   {
     name: "Moss",
-    description: "A colour palette builder with WCAG contrast checks. Export to CSS, Tailwind, or Figma tokens.",
+    description: "A colour palette builder with WCAG contrast checks. Export to CSS, Tailwind, or JSON tokens.",
     tags: ["design", "tool", "accessibility"],
     url: "https://FulledStacked.github.io/moss/"
   },
@@ -43,6 +43,15 @@ const PROJECTS = [
   }
 ];
 
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 function renderProjects() {
   const list = document.getElementById("project-list");
   if (!list) return;
@@ -61,15 +70,6 @@ function renderProjects() {
       </a>
     </li>
   `).join("");
-}
-
-function escapeHtml(str) {
-  return String(str)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
 }
 
 document.getElementById("year").textContent = new Date().getFullYear();
