@@ -27,7 +27,7 @@ const PROJECTS = [
     name: "Kiln",
     description: "A tiny local database for web apps. A small wrapper around IndexedDB with a JSON-shaped API.",
     tags: ["library", "local-first", "storage"],
-    url: "https://github.com/FulledStacked/kiln"
+    url: "https://FulledStacked.github.io/kiln/"
   },
   {
     name: "Hush",
