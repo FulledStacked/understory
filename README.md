@@ -27,7 +27,7 @@ Just files on your machine.
 | 04 | **Moss** | ✅ Live | [Moss](https://FulledStacked.github.io/moss/) |
 | 05 | **Kiln** | ✅ Live | [Kiln](https://FulledStacked.github.io/kiln/) |
 | 06 | **Hush** | ✅ Live | [Hush](https://FulledStacked.github.io/hush/) |
-| 07 | **Understory CSS** | 🔜 Soon | — |
+| 07 | **Understory CSS** | ✅ Live | [Understory CSS](https://FulledStacked.github.io/understory-css/) |
 
 ---
 
