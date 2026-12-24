@@ -33,7 +33,7 @@ const PROJECTS = [
     name: "Hush",
     description: "A minimal focus timer. One file, offline, no tracking. Closes when you're done.",
     tags: ["utility", "focus", "app"],
-    url: "https://github.com/FulledStacked/hush"
+    url: "https://FulledStacked.github.io/hush/"
   },
   {
     name: "Understory CSS",
